@@ -1,4 +1,4 @@
-# Orion's Homelab
+# My Homelab
 
 Welcome to my homelab! This repository is the living documentation of my homelab: its configurations, projects, and lessons learned along the way.
 
