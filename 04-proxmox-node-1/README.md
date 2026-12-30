@@ -8,6 +8,8 @@ How I set up my first virtualization server and gave it a permanent address on t
 
 The node is named `pve0` in Proxmox.
 
+> **Update:** The node now uses `192.168.30.10`, after I moved it to a dedicated server VLAN in [Step 6](../06-server-vlan/README.md). This page shows the original setup.
+
 ## Node Details
 
 | Item | Details |
@@ -39,9 +41,11 @@ Turn on the EliteDesk and press **F10** to open the BIOS. Then change these sett
 
 ### 3. Install Proxmox
 
-Save the BIOS changes, boot from the installer drive, and follow the prompts to install Proxmox on the SSD.
+1. Save the BIOS changes and boot from the installer drive.
+2. Select **Install Proxmox VE (Graphical)** from the menu.
+3. Follow the prompts to install Proxmox on the SSD.
 
-On the network screen, fill in:
+On the network screen, I filled in:
 
 | Field | Value |
 | --- | --- |
@@ -50,7 +54,7 @@ On the network screen, fill in:
 | Gateway | `192.168.0.1` |
 | DNS Server | `192.168.0.1` |
 
-> **Note:** I originally entered `192.168.0.60` during setup and changed it to `192.168.0.10` later. The table shows the final address, so using it from the start avoids that extra step.
+> **Note:** The table shows the final values. During setup, I originally entered `192.168.0.60` as the IP address and `192.168.1.1` as the gateway, and corrected both later.
 
 ### 4. Switch to the no-subscription repository
 
