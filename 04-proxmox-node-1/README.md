@@ -34,6 +34,7 @@ Turn on the EliteDesk and press **F10** to open the BIOS. Then change these sett
 | --- | --- | --- |
 | **Advanced > Boot Options** | Fast Boot | Disabled |
 | **Advanced > Boot Options** | Network (PXE) Boot | Disabled |
+| **Advanced > Boot Options** | Boot Order | Move the bootable USB drive to first |
 | **Advanced > Secure Boot Configuration** | Configure Legacy Support and Secure Boot | Legacy Support Enable and Secure Boot Disable |
 
 ### 3. Install Proxmox
