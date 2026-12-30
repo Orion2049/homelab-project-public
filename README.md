@@ -4,18 +4,28 @@ Welcome to my homelab! This repository is the living documentation of my homelab
 
 The goal is to get hands-on experience with a wide range of technologies and self-hosted services. Deploying applications, managing infrastructure, and trying new tools here gives me a place to learn, tinker, and push my technical skills further.
 
-## Server
-
+## Servers
+ 
+Two compact micro form factor PCs, each running [Proxmox VE](https://www.proxmox.com/en/proxmox-virtual-environment/overview), an open-source virtualization platform for hosting virtual machines and Linux containers.
+ 
 ### HP EliteDesk 800 G5 Mini - Proxmox Node 1
-
-A compact micro form factor PC that serves as the main server for the lab. It runs [Proxmox VE](https://www.proxmox.com/en/proxmox-virtual-environment/overview), an open-source virtualization platform for hosting virtual machines and Linux containers.
-
+ 
 | Component | Details |
 | --- | --- |
-| **CPU** | Intel Core i5-9600T (6 cores, 2.30 GHz) |
+| **CPU** | Intel Core i5-9600T (6 cores, 6 threads) |
 | **GPU** | Intel UHD Graphics (integrated) |
 | **RAM** | 16 GB (1x 16 GB) Samsung DDR4-2133 SODIMM |
-| **Storage** | 500 GB Crucial MX500 SSD |
+| **Storage** | 500 GB Crucial MX500 SATA SSD |
+| **Motherboard** | HP OEM |
+ 
+### HP Elite Mini 800 G9 - Proxmox Node 2
+ 
+| Component | Details |
+| --- | --- |
+| **CPU** | Intel Core i7-12700 (12 cores, 20 threads) |
+| **GPU** | Intel UHD Graphics 770 (integrated) |
+| **RAM** | 32 GB (1x 32 GB) Samsung DDR5-4800 SODIMM |
+| **Storage** | 256 GB SK hynix BC711 NVMe SSD |
 | **Motherboard** | HP OEM |
 
 ## Hardware
