@@ -50,3 +50,4 @@ The network devices that connect and secure the lab, listed from the internet co
 | 4 | [Setting Up Proxmox Node 1](04-proxmox-node-1/README.md) | BIOS settings, Proxmox installation, and moving the node to a static IP |
 | 5 | [Remote Access with Tailscale](05-tailscale/README.md) | Secure remote access through a subnet router, with network troubleshooting |
 | 6 | [Moving Servers to a Dedicated VLAN](06-server-vlan/README.md) | Server VLAN, a one-way firewall policy, and before-and-after testing |
+| 7 | [Setting Up Proxmox Node 2](07-proxmox-node-2/README.md) | Adding a second server to the existing VLAN, firewall, and remote access setup |
